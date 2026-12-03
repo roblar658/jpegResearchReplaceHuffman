@@ -1,0 +1,317 @@
+{
+  "q50_main": {
+    "huffman": {
+      "bytes": 3392,
+      "bpp": 0.414,
+      "cr": 58.0,
+      "delta_pct": 0.0,
+      "bd_rate_pct": 0.0,
+      "table_bytes": 614,
+      "enc_ms": 5.35,
+      "dec_ms": 2.01,
+      "n_dc": 840,
+      "n_ac": 3470,
+      "n_mpm": 840
+    },
+    "fibonacci": {
+      "bytes": 3266,
+      "bpp": 0.399,
+      "cr": 60.2,
+      "delta_pct": -3.71,
+      "bd_rate_pct": -4.25,
+      "table_bytes": 0,
+      "enc_ms": 5.31,
+      "dec_ms": 2.12,
+      "n_dc": 840,
+      "n_ac": 3470,
+      "n_mpm": 840
+    },
+    "exp_golomb": {
+      "bytes": 3085,
+      "bpp": 0.377,
+      "cr": 63.7,
+      "delta_pct": -9.05,
+      "bd_rate_pct": -10.02,
+      "table_bytes": 13,
+      "enc_ms": 5.27,
+      "dec_ms": 2.71,
+      "n_dc": 840,
+      "n_ac": 3470,
+      "n_mpm": 840
+    },
+    "golomb_rice": {
+      "bytes": 3187,
+      "bpp": 0.389,
+      "cr": 61.7,
+      "delta_pct": -6.04,
+      "bd_rate_pct": -7.13,
+      "table_bytes": 13,
+      "enc_ms": 5.87,
+      "dec_ms": 2.5,
+      "n_dc": 840,
+      "n_ac": 3470,
+      "n_mpm": 840
+    },
+    "arithmetic": {
+      "bytes": 3014,
+      "bpp": 0.368,
+      "cr": 65.2,
+      "delta_pct": -11.14,
+      "bd_rate_pct": -12.56,
+      "table_bytes": 0,
+      "enc_ms": 18.94,
+      "dec_ms": 18.58,
+      "n_dc": 840,
+      "n_ac": 3470,
+      "n_mpm": 840
+    },
+    "rans": {
+      "bytes": 3369,
+      "bpp": 0.411,
+      "cr": 58.4,
+      "delta_pct": -0.68,
+      "bd_rate_pct": -0.88,
+      "table_bytes": 588,
+      "enc_ms": 6.42,
+      "dec_ms": 1.74,
+      "n_dc": 840,
+      "n_ac": 3470,
+      "n_mpm": 840
+    }
+  },
+  "breakdown_by_q": {
+    "20": {
+      "huffman": {
+        "hdr_flags": 199,
+        "tables": 466,
+        "mpm": 191,
+        "dc": 238.8,
+        "ac": 1037.2,
+        "total": 2132,
+        "table_pct": 21.9
+      },
+      "fibonacci": {
+        "hdr_flags": 199,
+        "tables": 0,
+        "mpm": 256,
+        "dc": 288.5,
+        "ac": 1241.5,
+        "total": 1985,
+        "table_pct": 0.0
+      },
+      "exp_golomb": {
+        "hdr_flags": 199,
+        "tables": 12,
+        "mpm": 210,
+        "dc": 247.5,
+        "ac": 1195.5,
+        "total": 1864,
+        "table_pct": 0.6
+      },
+      "golomb_rice": {
+        "hdr_flags": 199,
+        "tables": 12,
+        "mpm": 207,
+        "dc": 290.0,
+        "ac": 1222.0,
+        "total": 1930,
+        "table_pct": 0.6
+      },
+      "arithmetic": {
+        "hdr_flags": 199,
+        "tables": 0,
+        "mpm": 198,
+        "dc": 255.2,
+        "ac": 1177.8,
+        "total": 1830,
+        "table_pct": 0.0
+      },
+      "rans": {
+        "hdr_flags": 199,
+        "tables": 445,
+        "mpm": 194,
+        "dc": 228.7,
+        "ac": 1042.3,
+        "total": 2109,
+        "table_pct": 21.1
+      }
+    },
+    "50": {
+      "huffman": {
+        "hdr_flags": 210,
+        "tables": 614,
+        "mpm": 245,
+        "dc": 362.4,
+        "ac": 1960.6,
+        "total": 3392,
+        "table_pct": 18.1
+      },
+      "fibonacci": {
+        "hdr_flags": 210,
+        "tables": 0,
+        "mpm": 323,
+        "dc": 409.1,
+        "ac": 2323.9,
+        "total": 3266,
+        "table_pct": 0.0
+      },
+      "exp_golomb": {
+        "hdr_flags": 210,
+        "tables": 13,
+        "mpm": 273,
+        "dc": 380.5,
+        "ac": 2208.5,
+        "total": 3085,
+        "table_pct": 0.4
+      },
+      "golomb_rice": {
+        "hdr_flags": 210,
+        "tables": 13,
+        "mpm": 267,
+        "dc": 454.6,
+        "ac": 2242.4,
+        "total": 3187,
+        "table_pct": 0.4
+      },
+      "arithmetic": {
+        "hdr_flags": 210,
+        "tables": 0,
+        "mpm": 252,
+        "dc": 388.1,
+        "ac": 2163.9,
+        "total": 3014,
+        "table_pct": 0.0
+      },
+      "rans": {
+        "hdr_flags": 210,
+        "tables": 588,
+        "mpm": 248,
+        "dc": 354.0,
+        "ac": 1969.0,
+        "total": 3369,
+        "table_pct": 17.5
+      }
+    },
+    "85": {
+      "huffman": {
+        "hdr_flags": 231,
+        "tables": 790,
+        "mpm": 332,
+        "dc": 576.0,
+        "ac": 3697.0,
+        "total": 5626,
+        "table_pct": 14.0
+      },
+      "fibonacci": {
+        "hdr_flags": 231,
+        "tables": 0,
+        "mpm": 438,
+        "dc": 634.4,
+        "ac": 4467.6,
+        "total": 5771,
+        "table_pct": 0.0
+      },
+      "exp_golomb": {
+        "hdr_flags": 231,
+        "tables": 13,
+        "mpm": 373,
+        "dc": 625.4,
+        "ac": 4269.6,
+        "total": 5512,
+        "table_pct": 0.2
+      },
+      "golomb_rice": {
+        "hdr_flags": 231,
+        "tables": 13,
+        "mpm": 363,
+        "dc": 766.2,
+        "ac": 4286.8,
+        "total": 5660,
+        "table_pct": 0.2
+      },
+      "arithmetic": {
+        "hdr_flags": 231,
+        "tables": 0,
+        "mpm": 341,
+        "dc": 604.5,
+        "ac": 3975.5,
+        "total": 5152,
+        "table_pct": 0.0
+      },
+      "rans": {
+        "hdr_flags": 231,
+        "tables": 749,
+        "mpm": 334,
+        "dc": 562.5,
+        "ac": 3701.5,
+        "total": 5578,
+        "table_pct": 13.4
+      }
+    }
+  },
+  "ablation": {
+    "fibonacci": {
+      "raw_byte": 3578,
+      "run_level": 3516,
+      "cat_extra": 3313,
+      "fixed_prior": 3266,
+      "freq_ranked": 3335
+    },
+    "exp_golomb": {
+      "raw_byte": 3525,
+      "run_level": 3130,
+      "cat_extra": 3108,
+      "fixed_prior": 3085,
+      "freq_ranked": 3143
+    },
+    "golomb_rice": {
+      "raw_byte": 3944,
+      "run_level": 3206,
+      "cat_extra": 3114,
+      "fixed_prior": 3187,
+      "freq_ranked": 3166
+    }
+  },
+  "blocksize_bpp": {
+    "Fixed 4\u00d74": {
+      "huffman": 0.588,
+      "fibonacci": 0.831,
+      "exp_golomb": 0.598,
+      "golomb_rice": 0.63,
+      "arithmetic": 0.494,
+      "rans": 0.509
+    },
+    "Fixed 8\u00d78": {
+      "huffman": 0.525,
+      "fibonacci": 0.643,
+      "exp_golomb": 0.528,
+      "golomb_rice": 0.555,
+      "arithmetic": 0.472,
+      "rans": 0.488
+    },
+    "Fixed 16\u00d716": {
+      "huffman": 0.537,
+      "fibonacci": 0.588,
+      "exp_golomb": 0.549,
+      "golomb_rice": 0.563,
+      "arithmetic": 0.509,
+      "rans": 0.528
+    },
+    "Fixed 32\u00d732": {
+      "huffman": 0.597,
+      "fibonacci": 0.673,
+      "exp_golomb": 0.637,
+      "golomb_rice": 0.643,
+      "arithmetic": 0.57,
+      "rans": 0.591
+    },
+    "Quadtree 4\u201332": {
+      "huffman": 0.414,
+      "fibonacci": 0.399,
+      "exp_golomb": 0.377,
+      "golomb_rice": 0.389,
+      "arithmetic": 0.368,
+      "rans": 0.411
+    }
+  }
+}

@@ -54,3 +54,4 @@ python tests_verify.py
 - `fig5_efficiency_and_speed.png` — Avstand til Shannon-entropi ($H_0$), hastighet vs. kompresjon (Pareto) og kodeordlengde $L(r)$
 - `fig6_fibonacci_ablation_and_blocks.png` — Ablasjon av 5 symbolkartlegginger for Fibonacci/Exp-Golomb/Golomb-Rice + blokkstørrelseeffekt
 - `benchmark_summary.csv` & `benchmark_results.json` — Eksakte tall fra siste kjøring
+- `IEEE Research Paper - Replacing Canonical Huffman in Quadtree-Intra JPEG.pdf` — 10-siders 2-kolonners IEEE-forskningsartikkel (kildekode i `paper/`)
