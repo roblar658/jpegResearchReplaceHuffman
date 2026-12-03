@@ -1,0 +1,433 @@
+{
+  "image": "Syntetisk testbilde",
+  "shape": [
+    256,
+    256,
+    3
+  ],
+  "quality": 50,
+  "quadtree": [
+    4,
+    32
+  ],
+  "psnr_db": 27.0879,
+  "baseline_8x8_bytes": 6890,
+  "baseline_8x8_bpp": 0.84106,
+  "baseline_8x8_psnr_db": 24.5069,
+  "shannon_h0_bytes": 2745.91,
+  "shannon_h0_bpp": 0.33519,
+  "bd_rates_pct": {
+    "huffman": 0.0,
+    "fibonacci": -4.2463,
+    "exp_golomb": -10.0188,
+    "golomb_rice": -7.1329,
+    "arithmetic": -12.562,
+    "rans": -0.8801,
+    "shannon_h0": -21.0376
+  },
+  "rd_qualities": [
+    10,
+    20,
+    30,
+    40,
+    50,
+    65,
+    75,
+    85,
+    92
+  ],
+  "rd_bytes": {
+    "huffman": [
+      1468,
+      2132,
+      2592,
+      3031,
+      3392,
+      4040,
+      4595,
+      5626,
+      7175
+    ],
+    "fibonacci": [
+      1374,
+      1985,
+      2444,
+      2847,
+      3266,
+      3944,
+      4603,
+      5771,
+      7596
+    ],
+    "exp_golomb": [
+      1240,
+      1864,
+      2306,
+      2707,
+      3085,
+      3760,
+      4381,
+      5512,
+      7286
+    ],
+    "golomb_rice": [
+      1288,
+      1930,
+      2380,
+      2784,
+      3187,
+      3846,
+      4511,
+      5660,
+      7468
+    ],
+    "arithmetic": [
+      1220,
+      1830,
+      2267,
+      2656,
+      3014,
+      3621,
+      4168,
+      5152,
+      6652
+    ],
+    "rans": [
+      1451,
+      2109,
+      2576,
+      3013,
+      3369,
+      4009,
+      4555,
+      5578,
+      7102
+    ]
+  },
+  "rd_bpp": {
+    "huffman": [
+      0.1792,
+      0.26025,
+      0.31641,
+      0.37,
+      0.41406,
+      0.49316,
+      0.56091,
+      0.68677,
+      0.87585
+    ],
+    "fibonacci": [
+      0.16772,
+      0.24231,
+      0.29834,
+      0.34753,
+      0.39868,
+      0.48145,
+      0.56189,
+      0.70447,
+      0.92725
+    ],
+    "exp_golomb": [
+      0.15137,
+      0.22754,
+      0.28149,
+      0.33044,
+      0.37659,
+      0.45898,
+      0.53479,
+      0.67285,
+      0.8894
+    ],
+    "golomb_rice": [
+      0.15723,
+      0.2356,
+      0.29053,
+      0.33984,
+      0.38904,
+      0.46948,
+      0.55066,
+      0.69092,
+      0.91162
+    ],
+    "arithmetic": [
+      0.14893,
+      0.22339,
+      0.27673,
+      0.32422,
+      0.36792,
+      0.44202,
+      0.50879,
+      0.62891,
+      0.81201
+    ],
+    "rans": [
+      0.17712,
+      0.25745,
+      0.31445,
+      0.3678,
+      0.41125,
+      0.48938,
+      0.55603,
+      0.68091,
+      0.86694
+    ]
+  },
+  "rd_psnr_db": [
+    23.0424,
+    24.8432,
+    25.9536,
+    26.5254,
+    27.0879,
+    27.616,
+    28.0301,
+    28.6338,
+    28.9804
+  ],
+  "ablation_totals_bytes": {
+    "fibonacci": {
+      "raw_byte": 3578,
+      "run_level": 3516,
+      "cat_extra": 3313,
+      "fixed_prior": 3266,
+      "freq_ranked": 3335
+    },
+    "exp_golomb": {
+      "raw_byte": 3525,
+      "run_level": 3130,
+      "cat_extra": 3108,
+      "fixed_prior": 3085,
+      "freq_ranked": 3143
+    },
+    "golomb_rice": {
+      "raw_byte": 3944,
+      "run_level": 3206,
+      "cat_extra": 3114,
+      "fixed_prior": 3187,
+      "freq_ranked": 3166
+    }
+  },
+  "blocksize_bpp": {
+    "Fast 4×4": {
+      "huffman": 0.58838,
+      "fibonacci": 0.83118,
+      "exp_golomb": 0.59778,
+      "golomb_rice": 0.63049,
+      "arithmetic": 0.49377,
+      "rans": 0.50903
+    },
+    "Fast 8×8": {
+      "huffman": 0.52527,
+      "fibonacci": 0.64307,
+      "exp_golomb": 0.52759,
+      "golomb_rice": 0.55542,
+      "arithmetic": 0.47192,
+      "rans": 0.48828
+    },
+    "Fast 16×16": {
+      "huffman": 0.53711,
+      "fibonacci": 0.58765,
+      "exp_golomb": 0.54932,
+      "golomb_rice": 0.56348,
+      "arithmetic": 0.50916,
+      "rans": 0.52832
+    },
+    "Fast 32×32": {
+      "huffman": 0.59717,
+      "fibonacci": 0.67297,
+      "exp_golomb": 0.63672,
+      "golomb_rice": 0.64258,
+      "arithmetic": 0.57007,
+      "rans": 0.59143
+    },
+    "Kvadtre 4–32": {
+      "huffman": 0.41406,
+      "fibonacci": 0.39868,
+      "exp_golomb": 0.37659,
+      "golomb_rice": 0.38904,
+      "arithmetic": 0.36792,
+      "rans": 0.41125
+    }
+  },
+  "multiscene": [
+    {
+      "scene": "Syntetisk (standard)",
+      "psnr_q50_db": 27.088,
+      "shannon_q50_bytes": 2745.91,
+      "shannon_bd_rate_pct": -19.879,
+      "coders_q50_bytes": {
+        "huffman": 3392,
+        "fibonacci": 3266,
+        "exp_golomb": 3085,
+        "golomb_rice": 3187,
+        "arithmetic": 3014,
+        "rans": 3369
+      },
+      "coders_q50_delta_pct": {
+        "huffman": 0.0,
+        "fibonacci": -3.715,
+        "exp_golomb": -9.051,
+        "golomb_rice": -6.044,
+        "arithmetic": -11.144,
+        "rans": -0.678
+      },
+      "coders_bd_rate_pct": {
+        "huffman": 0.0,
+        "fibonacci": -3.605,
+        "exp_golomb": -8.944,
+        "golomb_rice": -6.173,
+        "arithmetic": -11.741,
+        "rans": -0.783
+      }
+    },
+    {
+      "scene": "Glatt landskap",
+      "psnr_q50_db": 36.746,
+      "shannon_q50_bytes": 1379.87,
+      "shannon_bd_rate_pct": -27.007,
+      "coders_q50_bytes": {
+        "huffman": 1868,
+        "fibonacci": 1667,
+        "exp_golomb": 1534,
+        "golomb_rice": 1600,
+        "arithmetic": 1573,
+        "rans": 1848
+      },
+      "coders_q50_delta_pct": {
+        "huffman": 0.0,
+        "fibonacci": -10.76,
+        "exp_golomb": -17.88,
+        "golomb_rice": -14.347,
+        "arithmetic": -15.792,
+        "rans": -1.071
+      },
+      "coders_bd_rate_pct": {
+        "huffman": 0.0,
+        "fibonacci": -10.266,
+        "exp_golomb": -17.175,
+        "golomb_rice": -13.576,
+        "arithmetic": -16.448,
+        "rans": -1.157
+      }
+    },
+    {
+      "scene": "Skarpe kanter / UI",
+      "psnr_q50_db": 32.821,
+      "shannon_q50_bytes": 2287.03,
+      "shannon_bd_rate_pct": -21.035,
+      "coders_q50_bytes": {
+        "huffman": 2923,
+        "fibonacci": 2996,
+        "exp_golomb": 2615,
+        "golomb_rice": 2905,
+        "arithmetic": 2510,
+        "rans": 2813
+      },
+      "coders_q50_delta_pct": {
+        "huffman": 0.0,
+        "fibonacci": 2.497,
+        "exp_golomb": -10.537,
+        "golomb_rice": -0.616,
+        "arithmetic": -14.129,
+        "rans": -3.763
+      },
+      "coders_bd_rate_pct": {
+        "huffman": 0.0,
+        "fibonacci": 3.172,
+        "exp_golomb": -9.583,
+        "golomb_rice": 0.52,
+        "arithmetic": -13.586,
+        "rans": -3.504
+      }
+    },
+    {
+      "scene": "Naturlig tekstur (fBm)",
+      "psnr_q50_db": 35.733,
+      "shannon_q50_bytes": 4318.79,
+      "shannon_bd_rate_pct": -8.784,
+      "coders_q50_bytes": {
+        "huffman": 4745,
+        "fibonacci": 5251,
+        "exp_golomb": 4885,
+        "golomb_rice": 4821,
+        "arithmetic": 4489,
+        "rans": 4697
+      },
+      "coders_q50_delta_pct": {
+        "huffman": 0.0,
+        "fibonacci": 10.664,
+        "exp_golomb": 2.95,
+        "golomb_rice": 1.602,
+        "arithmetic": -5.395,
+        "rans": -1.012
+      },
+      "coders_bd_rate_pct": {
+        "huffman": 0.0,
+        "fibonacci": 11.05,
+        "exp_golomb": 3.344,
+        "golomb_rice": 0.602,
+        "arithmetic": -5.405,
+        "rans": -1.061
+      }
+    },
+    {
+      "scene": "Høyfrekvent mønster",
+      "psnr_q50_db": 18.639,
+      "shannon_q50_bytes": 10475.42,
+      "shannon_bd_rate_pct": -8.472,
+      "coders_q50_bytes": {
+        "huffman": 11339,
+        "fibonacci": 12581,
+        "exp_golomb": 11948,
+        "golomb_rice": 11753,
+        "arithmetic": 10863,
+        "rans": 11206
+      },
+      "coders_q50_delta_pct": {
+        "huffman": 0.0,
+        "fibonacci": 10.953,
+        "exp_golomb": 5.371,
+        "golomb_rice": 3.651,
+        "arithmetic": -4.198,
+        "rans": -1.173
+      },
+      "coders_bd_rate_pct": {
+        "huffman": 0.0,
+        "fibonacci": 11.138,
+        "exp_golomb": 5.332,
+        "golomb_rice": 4.171,
+        "arithmetic": -4.785,
+        "rans": -1.405
+      }
+    },
+    {
+      "scene": "Kompleks kompositt",
+      "psnr_q50_db": 32.765,
+      "shannon_q50_bytes": 3184.91,
+      "shannon_bd_rate_pct": -15.925,
+      "coders_q50_bytes": {
+        "huffman": 3762,
+        "fibonacci": 3871,
+        "exp_golomb": 3637,
+        "golomb_rice": 3734,
+        "arithmetic": 3420,
+        "rans": 3734
+      },
+      "coders_q50_delta_pct": {
+        "huffman": 0.0,
+        "fibonacci": 2.897,
+        "exp_golomb": -3.323,
+        "golomb_rice": -0.744,
+        "arithmetic": -9.091,
+        "rans": -0.744
+      },
+      "coders_bd_rate_pct": {
+        "huffman": 0.0,
+        "fibonacci": 2.255,
+        "exp_golomb": -3.971,
+        "golomb_rice": -2.204,
+        "arithmetic": -9.442,
+        "rans": -0.809
+      }
+    }
+  ]
+}

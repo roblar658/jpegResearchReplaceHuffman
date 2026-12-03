@@ -1,0 +1,7 @@
+coder,name,family,quality,total_bytes,bpp,compression_ratio,delta_vs_huffman_pct,bd_rate_pct,table_bytes,header_and_flags_bytes,mpm_payload_bytes,dc_bytes,ac_bytes,encode_ms,decode_ms,psnr_db,shannon_total_bytes,roundtrip_ok
+huffman,Kanonisk Huffman (ref),Prefiks (statisk),50,3392,0.414062,57.9623,0.0000,0.0000,614,210,245,362.38,1960.62,5.5189,2.2031,27.0879,2745.91,True
+fibonacci,Fibonacci (Zeckendorf),Universell prefiks,50,3266,0.398682,60.1984,-3.7146,-4.2463,0,210,323,409.12,2323.88,4.9957,1.8574,27.0879,2745.91,True
+exp_golomb,Exp-Golomb (adaptiv k),Universell prefiks,50,3085,0.376587,63.7303,-9.0507,-10.0188,13,210,273,380.50,2208.50,5.6909,2.5977,27.0879,2745.91,True
+golomb_rice,Golomb-Rice (adaptiv k),Parametrisk prefiks,50,3187,0.389038,61.6906,-6.0436,-7.1329,13,210,267,454.62,2242.38,5.8234,2.4504,27.0879,2745.91,True
+arithmetic,Adaptiv aritmetisk (m/ ESC),Fraksjonell-bit (adaptiv),50,3014,0.367920,65.2316,-11.1439,-12.5620,0,210,252,388.14,2163.86,17.7797,17.7768,27.0879,2745.91,True
+rans,rANS (Asymmetric Numeral Sys.),Fraksjonell-bit (statisk),50,3369,0.411255,58.3580,-0.6781,-0.8801,588,210,248,354.00,1969.00,8.0052,1.8635,27.0879,2745.91,True
